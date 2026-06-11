@@ -4,6 +4,7 @@ import os
 DB_NAME = "data/luxwash.db"
 
 def init_db():
+    os.makedirs(os.path.dirname(DB_NAME), exist_ok=True)
     conn = sqlite3.connect(DB_NAME)
     cursor = conn.cursor()
     
